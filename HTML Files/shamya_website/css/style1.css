@@ -927,6 +927,12 @@ footer .copyright {
     max-height: 100% !important;
   }
 }
+
+section.services .service p {
+    text-align: left;
+    font-size: 15px;
+    line-height: 1.6;
+} 
 /*
 	Soul by TEMPLATE STOCK
 	templatestock.co @templatestock
